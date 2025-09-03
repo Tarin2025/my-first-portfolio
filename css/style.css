@@ -1,4 +1,4 @@
-/* ===== Reset ===== */
+/* reset */
 * {
     margin: 0;
     padding: 0;
@@ -8,8 +8,7 @@
 body {
     font-family: 'Poppins', sans-serif;
 }
-
-/* ===== Navbar ===== */
+/* navbar */
 nav {
     background: linear-gradient(90deg, #8e2de2, #4a00e0); 
     padding: 15px 40px;
@@ -47,7 +46,7 @@ nav ul li a::after {
     display: block;
     height: 2px;
     width: 0;
-    background: #ffd6f7; /* soft highlight */
+    background: #ffd6f7;
     transition: 0.3s;
     position: absolute;
     bottom: -5px;
@@ -62,7 +61,7 @@ nav ul li a:hover {
     color: #ffd6f7;
 }
 
-/* ===== Hero Section ===== */
+/* hero section */
 .hero {
     height: calc(100vh - 70px);
     background: linear-gradient(to right, #f5f7fa, #c3cfe2);
@@ -111,8 +110,7 @@ nav ul li a:hover {
     background: #4a00e0;
     transform: translateY(-3px);
 }
-
-/* ===== Footer ===== */
+/* footer */
 footer {
     background: linear-gradient(90deg, #8e2de2, #4a00e0);
     color: white;
@@ -261,7 +259,7 @@ footer {
 }
 
 
-/* ===== Contact Section ===== */
+/* Contact Section  */
 #contact {
     background: linear-gradient(to right,#f5f7fa, #c3cfe2 );
     padding: 80px 20px;
